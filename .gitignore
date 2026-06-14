@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.sqlite3
+*.log
+*.ipynb
+.DS_Store
+send_titles_only.py
