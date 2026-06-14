@@ -1,0 +1,16 @@
+{
+  "platform": "python",
+  "port": 80,
+  "build": {
+    "location": "germany"
+  },
+  "disks": [
+    {
+      "name": "data",
+      "mountTo": "/data"
+    }
+  ],
+  "cron": [
+    "30 8 * * * sh -c 'curl -fsS \"http://localhost:80/run-news?key=$CRON_SECRET\"'"
+  ]
+}
